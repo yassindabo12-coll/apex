@@ -1,0 +1,6 @@
+{
+  "name": "APEX Partners",
+  "description": "Premium cyber-themed casino affiliate program card with neon effects and dynamic commission calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
